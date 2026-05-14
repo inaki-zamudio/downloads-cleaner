@@ -17,7 +17,7 @@ Script de Python para organizar automáticamente la carpeta de descargas por ext
     extension_map = {
     home / "MiCarpeta/Fotos": (".jpg", ".png"),
     home / "Documentos/PDFs": (".pdf"),
-  }
+     }
    ```
 4. **Si querés usarlo sin tener que escribir `./` cada vez**:
 
